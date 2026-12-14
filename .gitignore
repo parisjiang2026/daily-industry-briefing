@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Test / render outputs (generated, never committed)
+.pytest_cache/
+_selftest_output/
+output/
+*.png
+*.jpg
+!examples/**/*.png
+
+# Local secrets / credentials — never commit
+*config.json
+!profiles/**/profile.json
+!profiles/**/brief_data.json
+.env
+*.key
+*.token
+wechat_*.py
+
+# OS
+.DS_Store
+Thumbs.db

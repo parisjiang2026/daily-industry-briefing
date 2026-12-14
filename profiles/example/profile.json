@@ -1,0 +1,96 @@
+{
+  "_comment": "DEMO PROFILE — every label here is fictional. Contains no real industry, company, price or source.",
+  "canvas": {
+    "width": 1080,
+    "margin": 72,
+    "badge": 64,
+    "badge_gap": 24,
+    "cover_height": 1920
+  },
+  "palette": {
+    "bg_top": [11, 18, 32],
+    "bg_bot": [15, 26, 44],
+    "cover_bg_top": [252, 253, 255],
+    "cover_bg_bot": [238, 242, 247],
+    "cover_ink": [11, 18, 32],
+    "cover_sub": [100, 116, 138],
+    "cover_accent": [11, 122, 85],
+    "ink": [255, 255, 255],
+    "muted": [168, 179, 197],
+    "dim": [120, 132, 150],
+    "line": [203, 213, 225],
+    "up": [239, 68, 68],
+    "down": [34, 197, 94],
+    "flat": [168, 179, 197]
+  },
+  "type": {
+    "kicker": 28,
+    "title": 88,
+    "subtitle": 30,
+    "card_title": 42,
+    "card_body": 28,
+    "cell": 28,
+    "note": 26,
+    "footer": 22,
+    "watermark": 110
+  },
+  "dates": { "label": "zh" },
+  "meta": {
+    "kicker_template": "DEMO INDUSTRY BRIEF · {date}",
+    "cover_title_lines": ["示例", "产业链", "晨报"],
+    "cover_subtitle_template": "{count} sections · synthetic sample data",
+    "source_line": "数据来源：虚构示例数据（非真实行情，请勿用于决策）",
+    "footer_note": "SYNTHETIC DEMO · NOT REAL MARKET DATA",
+    "_title_limit": "24"
+  },
+  "parse": {
+    "max_chars": 130,
+    "max_items": 5,
+    "min_items": 3,
+    "min_body_chars": 60,
+    "title_limit": 24
+  },
+  "ranking_keywords": {
+    "示例": 10,
+    "样本": 5
+  },
+  "sections": [
+    {
+      "id": "cover",
+      "title": "封面",
+      "kind": "cover",
+      "file": "00-cover.png",
+      "accent": [11, 122, 85],
+      "height_budget": 1920
+    },
+    {
+      "id": "world",
+      "title": "全球要闻",
+      "kind": "cards",
+      "file": "01-world.png",
+      "accent": [59, 130, 246],
+      "source_heading": "1. 全球要闻",
+      "subtitle_template": "TOP 5 · 合成示例要闻",
+      "height_budget": 2500
+    },
+    {
+      "id": "domestic",
+      "title": "本地动态",
+      "kind": "cards",
+      "file": "02-domestic.png",
+      "accent": [239, 68, 68],
+      "source_heading": "2. 本地动态",
+      "subtitle_template": "TOP 5 · 合成示例动态",
+      "height_budget": 2500
+    },
+    {
+      "id": "prices",
+      "title": "示例价格表",
+      "kind": "table",
+      "file": "03-prices.png",
+      "accent": [245, 181, 1],
+      "subtitle_template": "内容回溯 {content_date} · 单位：示例币/单位",
+      "height_budget": 2500
+    }
+  ]
+}

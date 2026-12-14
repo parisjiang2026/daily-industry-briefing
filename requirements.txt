@@ -1,0 +1,5 @@
+# Runtime dependency. Python >= 3.10 required.
+Pillow>=10.0
+
+# Development / testing only (not needed to render):
+# pytest>=8.0

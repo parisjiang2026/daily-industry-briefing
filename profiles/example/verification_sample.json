@@ -1,0 +1,49 @@
+{
+  "_comment": "SYNTHETIC examples for the fact-verification CLI. All values fictional.",
+  "claims": [
+    {
+      "subject": "示例原料甲",
+      "value": "100.00",
+      "as_of": "2026-01-04",
+      "source": "示例源（虚构）",
+      "calibre": "虚构市场现货",
+      "published": "2026-01-05"
+    },
+    {
+      "subject": "示例原料乙",
+      "value": "200.00",
+      "as_of": "2026-01-04",
+      "source": "示例源（虚构）",
+      "calibre": "虚构市场现货"
+    },
+    {
+      "subject": "BAD-EXAMPLE (intentionally incomplete)",
+      "value": "300.00",
+      "as_of": null,
+      "source": null,
+      "calibre": null
+    }
+  ],
+  "directions": [
+    {
+      "subject": "示例原料甲 日涨跌",
+      "before": 98,
+      "after": 100,
+      "claimed": "up",
+      "same_source": true,
+      "same_calibre": true
+    },
+    {
+      "subject": "BAD-EXAMPLE 方向错误（故意）",
+      "before": 100,
+      "after": 98,
+      "claimed": "up",
+      "same_source": true,
+      "same_calibre": true
+    }
+  ],
+  "narrative": [
+    "本页所有内容均为合成示例数据，缺口按规则标注为未取得，不以零值或前值填补。",
+    "TODO: 这是一条故意留下的占位文本，用于演示占位符检查会报错。"
+  ]
+}
